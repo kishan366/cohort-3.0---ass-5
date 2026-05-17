@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: 'Poppins', sans-serif;
+    border: 5px solid rgb(255, 255, 255);
+}
+
+.lombok {
+    background-image: url('./download.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    color: aliceblue;
+    padding: 20px;
+    gap: 60px;
+}
+
+.nav h2 {
+    margin-right: auto;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    display: flex;
+}
+
+
+.center {
+    text-align: center;
+    padding: 200px;
+    color: #ffffff;
+    font-size: 60px;
+    text-transform: capitalize;
+}
+
+.center h4 {
+    font-size: 40px;
+}
+
+.center hr {
+    width: 5%;
+    border: none;
+    height: 3px;
+    background-color: #ffffff;
+    margin: auto;
+}
+
+.center2 {
+    text-align: center;
+    padding: 30px;
+    color: #0a0000;
+    font-size: 20px;
+    text-transform: capitalize;
+    padding: 75px;
+}
+
+.center2 hr {
+    width: 8%;
+    border: none;
+    height: 3px;
+    background-color: #0e0000;
+    margin: auto;
+}
+
+.boxx {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.boxx img {
+    height: fit-content;
+    width: 100%;
+}
+
+.box1 {
+    background-color: #ffffff;
+    height: 400px;
+    width: 300px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.box2 {
+    background-color: #ffffff;
+    height: 400px;
+    width: 300px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.box3 {
+    background-color: #ffffff;
+    height: 400px;
+    width: 300px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.box1 img,
+.box2 img,
+.box3 img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.box1 p,
+.box2 p,
+.box3 p {
+    padding: 30px 20px;
+    text-align: center;
+    color: #0a0000;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.box1 hr,
+.box2 hr,
+.box3 hr {
+    width: 25%;
+    border: none;
+    height: 3px;
+    background-color: #0a0000;
+    margin: 20px auto 0;
+}
+
+.center3 {
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+}
+
+
+.center3 p {
+    font-size: larger;
+    margin: auto;
+    padding: 70px;
+}
+
+.center3 hr {
+    width: 100px;
+    border: none;
+    height: 5px;
+    background-color: #0a0000;
+    margin: 0 auto 30px auto;
+}
+
+.center3 h1 {
+    font-size: 40px;
+    color: #0a0000;
+    text-align: center;
+    width: 100%;
+}
+
+.about p {
+    width: 100%;
+    font-size: 20px;
+    line-height: 1.7;
+    font-weight: 500;
+    color: black;
+}
+
+.bottom {
+    text-align: center;
+    padding: 100px;
+    background-color: #F5F7F6;
+}
+
+.bottom h1 {
+    font-size: 60px;
+}
+
+.bottom form input {
+    padding: 15px 60px;
+    background-color: #FFFFFF;
+    border: none;
+}
+
+.bottom form {
+    padding: 10px;
+}
+
+.bottom button {
+    margin: 10px;
+    padding: 10px 10px;
+    width: 100px;
+}
+
+.bott1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    background: #f3f3f3;
+}
+
+
+.icons {
+    display: flex;
+    gap: 18px;
+}
+
+.icons i {
+    font-size: 28px;
+    cursor: pointer;
+    color: black;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
